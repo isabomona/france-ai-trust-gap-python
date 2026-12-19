@@ -1,8 +1,9 @@
 # The Fall of Icarus: France's AI Leadership & Public Trust Gap
 
-Python data analysis and visualization pipeline for the data-journalism feature ***"The Fall of Icarus: France's AI Leadership Fuels Anxiety"*** (published in *European Prism*, Dec. 2025).
+Python data analysis and visualization pipeline behind the data-journalism essay ***"The Fall of Icarus: Why France’s AI Ambitions Fuel Public Anxiety"***.
 
-- **Read the full story:** [European Prism — Online Version](https://sites.google.com/view/european-prism-no141/read-now)
+- **Published Version (*Other Latitudes* on Substack):** [Read the full essay](https://otherlatitudes1.substack.com/p/the-fall-of-icarus-why-frances-ai)
+- **Project Origin:** Originally built as a graduate data-journalism coursework project (Erasmus Mundus MA in Journalism, Media and Globalisation, University of Amsterdam / Aarhus University, 2025) and subsequently revised and expanded—including institutional context on Spain's AI supervisory agency (AESIA)—for public publication on Substack.
 
 ## Overview
 
